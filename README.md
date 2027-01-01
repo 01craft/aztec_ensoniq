@@ -6,7 +6,7 @@ Aztec was a groundbreaking game for what it did back in 1982, but one thing I've
 
 It turned out the source code to Aztec was recovered and posted to archive.org.  From there I was able to cobble together a way to patch the game to insert sound queues at (most of) the appropriate spots.  And thanks to NinjaForce's awesome NinjaTracker+, I was able to use their audio streaming routines to put in some pretty nice sounds.  You'll find stereo panning is there as well.
 
-This is the original 8-bit Aztec game with my Ensoniq audio work for the Apple IIgs as presented at Kansasfest 2023. Gameplay uses Apple II Hi-Res graphics. 
+This is the original 8-bit Aztec game with my Ensoniq audio work for the Apple IIgs as presented at Kansasfest 2023. Gameplay uses the original Apple II Hi-Res graphics. 
 
 
 
