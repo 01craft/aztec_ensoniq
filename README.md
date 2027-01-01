@@ -17,7 +17,7 @@ The disk is bootable and you can otherwise launch the SYSTEM from it mounted in 
 ## AI
 AI contributions to this code are mostly limited to the credits SHR art and a recent tweak to collect the 2023 code into a convenient single launcher.
 
-The two musical scores are original.
+The two songs (theme, and credits) are original and not AI generated.
 
 
 
